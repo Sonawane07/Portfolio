@@ -194,24 +194,6 @@ export const PROJECTS: Project[] = [
     heroEmoji: '🤖',
   },
   {
-    id: 'portfolio-site',
-    title: 'Personal Portfolio Website',
-    timeframe: '2026',
-    category: 'Full Stack',
-    subtitle: 'This site: Next.js, animations, and hosted resume PDFs.',
-    detailDescription:
-      'Modern portfolio built with Next.js, TypeScript, and Tailwind. Showcases projects with expandable cards, live deployment on Vercel, and downloadable AI/ML and SDE resumes.',
-    bullets: [
-      'Responsive layout with motion-enhanced sections and project showcase.',
-      'Static generation for fast loads; resumes served from /public.',
-    ],
-    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vercel'],
-    tags: ['Web', 'Portfolio'],
-    githubUrl: 'https://github.com/Sonawane07/Portfolio',
-    heroGradient: 'from-amber-500/35 via-slate-800/50 to-slate-950',
-    heroEmoji: '✨',
-  },
-  {
     id: 'text2image',
     title: 'Text to Image Generation (Stable Diffusion + LoRA)',
     timeframe: 'Jan 2025 to May 2025',
