@@ -108,6 +108,36 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'contextflow',
+    title: 'ContextFlow: AI Meeting Copilot',
+    timeframe: '2026',
+    category: 'Full Stack / AI',
+    subtitle: 'Human-in-the-loop meeting briefs with approval-gated follow-up actions.',
+    detailDescription:
+      'Polished Next.js meeting productivity MVP that turns focused synthetic context into structured briefs and reviewable follow-up actions. The architecture separates AI providers from repository interfaces, validates model output and API mutations with Zod, and preserves a clear approval boundary with an inspectable audit trail. Demo mode works without credentials, while Supabase, pgvector, Inngest, Claude Code, and MCP artifacts document the path toward production.',
+    bullets: [
+      'Built a responsive five-page Next.js App Router experience covering meeting preparation, structured brief generation, action review, and decision history.',
+      'Designed explicit pending-to-approved or rejected transitions with typed API routes, conflict handling, and audit records so AI suggestions never execute silently.',
+      'Implemented deterministic mock and optional server-only Anthropic providers with Zod-validated JSON output, meaningful tests, and GitHub Actions CI.',
+    ],
+    tech: [
+      'Next.js',
+      'TypeScript',
+      'React',
+      'Tailwind CSS',
+      'Zod',
+      'Anthropic',
+      'Supabase',
+      'pgvector',
+      'Inngest',
+      'MCP',
+    ],
+    tags: ['Full Stack', 'AI', 'GenAI', 'Backend'],
+    githubUrl: 'https://github.com/Sonawane07/contextflow-ai-meeting-copilot',
+    heroGradient: 'from-lime-500/35 via-emerald-900/45 to-slate-950',
+    heroEmoji: '\u{1F9ED}',
+  },
+  {
     id: 'incident-handoff',
     title: 'Incident Handoff Platform',
     timeframe: '2026',
